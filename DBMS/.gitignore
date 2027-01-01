@@ -1,0 +1,14 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Exported HTML duplicates
+*.html
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uncomment below if making this repository public and excluding course PDFs:
+# **/slides/
+# **/tutorials/
