@@ -2,13 +2,12 @@
 .ipynb_checkpoints/
 */.ipynb_checkpoints/
 
-# Exported HTML duplicates
-*.html
-
-# Raw PDFs, lecture slides, and tutorials
+# Local-only HTML exports, archives, and PDFs/slides
+exports/
+slides/
 *.pdf
-**/slides/
-**/tutorials/
+*.html
+*.zip
 
 # OS files
 .DS_Store
