@@ -5,10 +5,11 @@
 # Exported HTML duplicates
 *.html
 
+# Raw PDFs, lecture slides, and tutorials
+*.pdf
+**/slides/
+**/tutorials/
+
 # OS files
 .DS_Store
 Thumbs.db
-
-# Uncomment below if making this repository public and excluding course PDFs:
-# **/slides/
-# **/tutorials/
